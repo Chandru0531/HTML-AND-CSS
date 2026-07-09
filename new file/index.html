@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CR Builders | Find Your Perfect Place to Call Home</title>
+  <meta name="description"
+    content="CR Builders - premium real estate listings, trusted agents, and homes for every stage of life.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="responsive.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Center the hero/banner image and ensure it covers the hero area */
+    .hero {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+    }
+
+    .hero-bg img {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      min-width: 100%;
+      min-height: 100%;
+      width: auto;
+      height: auto;
+      transform: translate(-50%, -50%);
+      object-fit: cover;
+      object-position: center center;
+      display: block;
+    }
+
+    /* Ensure content and form sit above the background image */
+    .hero-content,
+    .search-card {
+      position: relative;
+      z-index: 1;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+
+      <a href="#" class="logo">CR<span>Builders</span></a>
+
+      <!-- checkbox hack for the mobile menu, no JS needed -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle navigation menu"><span></span></label>
+
+      <nav class="main-nav">
+        <ul>
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#properties">Properties</a></li>
+          <li><a href="#offers">Best Offers</a></li>
+          <li><a href="#cities">Cities</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="#" class="btn btn-primary add-listing-btn">+ Add Listing</a>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- hero -->
+    <section class="hero" id="home">
+      <div class="hero-bg">
+        <img
+          src="https://static.vecteezy.com/system/resources/thumbnails/026/586/056/small/beautiful-modern-house-exterior-with-carport-modern-residential-district-and-minimalist-building-concept-by-ai-generated-free-photo.jpg"
+          alt="City skyline illustration">
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-content">
+        <p class="eyebrow">Trusted by 200+ home owners</p>
+        <h1>Real listings<br>Real agents. Zero guesswork.</h1>
+        <p class="hero-subtitle">
+          Browse thousands of verified listings, connect with local experts,
+          and move in with total confidence — every step of the way.
+        </p>
+
+        <ul class="category-icons">
+          <li><span><i class="fa-solid fa-house"></i></span>Houses</li>
+          <li><span><i class="fa-solid fa-building"></i></span>Apartments</li>
+          <li><span><i class="fa-solid fa-mountain-city"></i></span>Villas</li>
+          <li><span><i class="fa-solid fa-briefcase"></i></span>Offices</li>
+          <li><span><i class="fa-solid fa-map-marker-alt"></i></span>Land</li>
+        </ul>
+      </div>
+
+      <div class="container">
+        <form class="search-card" action="#" method="get">
+          <div class="search-field">
+            <label for="location">Location</label>
+            <input type="text" id="location" name="location" placeholder="City, neighborhood, or ZIP">
+          </div>
+
+          <div class="search-divider"></div>
+
+          <div class="search-field">
+            <label for="status">Property Status</label>
+            <select id="status" name="status">
+              <option>For Sale</option>
+              <option>For Rent</option>
+              <option>New Launch</option>
+            </select>
+          </div>
+
+          <div class="search-divider"></div>
+
+          <div class="search-field">
+            <label for="type">Property Type</label>
+            <select id="type" name="type">
+              <option>House</option>
+              <option>Apartment</option>
+              <option>Villa</option>
+              <option>Office</option>
+              <option>Land</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn btn-primary search-btn">Search Homes</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section featured-properties" id="properties">
+      <div class="container">
+
+        <div class="section-heading">
+          <p class="eyebrow">Featured Listings</p>
+          <h2>Handpicked properties, ready for a walkthrough</h2>
+          <p class="section-subtitle">A curated shortlist of homes our agents personally verified this week.</p>
+        </div>
+
+        <div class="property-grid">
+
+          <article class="property-card">
+            <div class="property-media">
+              <img
+                src="https://imagescdn.homes.com/i2/ggJpRd70GXS_af4bTxbiEwApxDkz7srRoNB9iAog5ig/102/maplewood-nj.jpg?p=1"
+                alt="Maplewood Family Residence">
+              <span class="badge badge-sale">For Sale</span>
+              <button class="fav-btn" aria-label="Save to favorites">&#9825;</button>
+            </div>
+            <div class="property-body">
+              <div class="property-price">$428,000</div>
+              <h3 class="property-title">Maplewood Family Residence</h3>
+              <p class="property-address"><span class="icon-pin"></span>214 Maplewood Ave, Austin, TX</p>
+              <ul class="property-meta">
+                <li><span class="icon-bed"></span>4 Beds</li>
+                <li><span class="icon-bath"></span>3 Baths</li>
+                <li><span class="icon-area"></span>2,400 sqft</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="property-card">
+            <div class="property-media">
+              <img
+                src="https://ssl.cdn-redfin.com/photo/rent/01c7d38e-fb57-4d7a-a09d-09898a1f4d3c/islphoto/genIsl.36_2.jpg"
+                alt="Harborview Loft Apartment">
+              <span class="badge badge-rent">For Rent</span>
+              <button class="fav-btn" aria-label="Save to favorites">&#9825;</button>
+            </div>
+            <div class="property-body">
+              <div class="property-price">$2,150<span>/mo</span></div>
+              <h3 class="property-title">Harborview Loft Apartment</h3>
+              <p class="property-address"><span class="icon-pin"></span>88 Harbor St, Seattle, WA</p>
+              <ul class="property-meta">
+                <li><span class="icon-bed"></span>2 Beds</li>
+                <li><span class="icon-bath"></span>2 Baths</li>
+                <li><span class="icon-area"></span>1,120 sqft</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="property-card">
+            <div class="property-media">
+              <img src="https://hpzplans.com/cdn/shop/files/2570-SUpdatedFront_2.jpg?v=1779487348&width=990"
+                alt="Willow Creek Modern Villa">
+              <span class="badge badge-sale">For Sale</span>
+              <button class="fav-btn" aria-label="Save to favorites">&#9825;</button>
+            </div>
+            <div class="property-body">
+              <div class="property-price">$615,500</div>
+              <h3 class="property-title">Willow Creek Modern Villa</h3>
+              <p class="property-address"><span class="icon-pin"></span>12 Willow Creek Rd, Denver, CO</p>
+              <ul class="property-meta">
+                <li><span class="icon-bed"></span>5 Beds</li>
+                <li><span class="icon-bath"></span>4 Baths</li>
+                <li><span class="icon-area"></span>3,180 sqft</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="property-card">
+            <div class="property-media">
+              <img src="https://photos.zillowstatic.com/fp/ffa6443f6ee17b73cea977cb090e8835-cc_ft_960.jpg"
+                alt="Sunset Ridge Townhouse">
+              <span class="badge badge-new">New</span>
+              <button class="fav-btn" aria-label="Save to favorites">&#9825;</button>
+            </div>
+            <div class="property-body">
+              <div class="property-price">$349,900</div>
+              <h3 class="property-title">Sunset Ridge Townhouse</h3>
+              <p class="property-address"><span class="icon-pin"></span>76 Sunset Ridge, Phoenix, AZ</p>
+              <ul class="property-meta">
+                <li><span class="icon-bed"></span>3 Beds</li>
+                <li><span class="icon-bath"></span>2 Baths</li>
+                <li><span class="icon-area"></span>1,860 sqft</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="property-card">
+            <div class="property-media">
+              <img src="https://assets.executivecentre.com/assets/Gurgaon-DLFDowntown-Reception_Gallery.jpg"
+                alt="Downtown Executive Office">
+              <span class="badge badge-rent">For Rent</span>
+              <button class="fav-btn" aria-label="Save to favorites">&#9825;</button>
+            </div>
+            <div class="property-body">
+              <div class="property-price">$3,400<span>/mo</span></div>
+              <h3 class="property-title">Downtown Executive Office</h3>
+              <p class="property-address"><span class="icon-pin"></span>500 5th Ave, New York, NY</p>
+              <ul class="property-meta">
+                <li><span class="icon-bed"></span>Open Plan</li>
+                <li><span class="icon-bath"></span>2 Baths</li>
+                <li><span class="icon-area"></span>2,900 sqft</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="property-card">
+            <div class="property-media">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9tivqFAJ19gCVA3HIByFjQFsR0pErR3d2-fcqLO717ggr_SgVye-zSQID&s=10"
+                alt="Oakhaven Garden Estate">
+              <span class="badge badge-sale">For Sale</span>
+              <button class="fav-btn" aria-label="Save to favorites">&#9825;</button>
+            </div>
+            <div class="property-body">
+              <div class="property-price">$742,000</div>
+              <h3 class="property-title">Oakhaven Garden Estate</h3>
+              <p class="property-address"><span class="icon-pin"></span>9 Oakhaven Ln, Charlotte, NC</p>
+              <ul class="property-meta">
+                <li><span class="icon-bed"></span>6 Beds</li>
+                <li><span class="icon-bath"></span>5 Baths</li>
+                <li><span class="icon-area"></span>4,050 sqft</li>
+              </ul>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="section-cta">
+          <a href="#" class="btn btn-outline">View All Properties</a>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="cities">
+
+      <div class="heading">
+        <h1>Select a city to begin exploring its neighborhoods</h1>
+        <p>Lorem ipsum dolor sit amet, atqui sanctus delectus in duo. Purto fuisset sed et.</p>
+      </div>
+
+      <div class="card-container">
+
+        <div class="card">
+          <img src="https://cdn.craft.cloud/101e4579-0e19-46b6-95c6-7eb27e4afc41/assets/uploads/Guides/chicago-illinois-frommers.jpg" alt="Chicago">
+          <div class="overlay">
+            <h2>5</h2>
+            <span>Real Estate</span>
+
+            <div class="line"></div>
+
+            <h3>Chicago</h3>
+            <p>Illinois</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://res.klook.com/images/w_1200,h_630,c_fill,q_65/w_80,x_15,y_15,g_south_west,l_Klook_water_br_trans_yhcmh3/activities/dyyv4f8c6fo59ezlnwsf/MiamiGuidedCityTour-Klook.jpg" alt="Miami">
+          <div class="overlay">
+            <h2>4</h2>
+            <span>Real Estate</span>
+
+            <div class="line"></div>
+
+            <h3>Miami</h3>
+            <p>Florida</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://media.tacdn.com/media/attractions-splice-spp-674x446/07/bd/6f/17.jpg" alt="New York">
+          <div class="overlay">
+            <h2>5</h2>
+            <span>Real Estate</span>
+
+            <div class="line"></div>
+
+            <h3>New York</h3>
+            <p>New York</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE_I3n5dFaz6WCla_4xeUALWK5-jNq_1rI8G94JGDDjab-vVLxqvEDMI4&s=10" alt="">
+          <div class="overlay">
+            <h2>4</h2>
+            <span>Real Estate</span>
+
+            <div class="line"></div>
+
+            <h3>San Diego</h3>
+            <p>California</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://pohcdn.com/sites/default/files/styles/node__blog_post__bp_banner/public/2023-02/san-francisco-view.jpg" alt="">
+          <div class="overlay">
+            <h2>3</h2>
+            <span>Real Estate</span>
+
+            <div class="line"></div>
+
+            <h3>San Francisco</h3>
+            <p>California</p>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- best offers -->
+    <section class="section best-offers" id="offers"> 
+      <div class="container">
